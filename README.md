@@ -46,7 +46,6 @@ Automatically analyzes URLs using intelligent rule-based AI detection:
 -   HTTPS verification
 -   Suspicious domain detection (.tk, .ml, .ga)
 -   IP address usage detection
--   URL shortener identification
 -   Phishing keyword detection
 -   Threat scoring (0--100)
 -   Real-time risk reporting
@@ -62,13 +61,7 @@ Real-time sentiment classification:
 
 ------------------------------------------------------------------------
 
-## 🔗 Smart URL Shortener
 
-Integrated with **is.gd API**: - Permanent shortened URLs - One-click
-copy functionality - Clickable test links - Automatic fallback system -
-LocalStorage tracking
-
-------------------------------------------------------------------------
 
 ## 🎨 Customization System
 
@@ -118,7 +111,7 @@ LocalStorage tracking
 ## 🛠️ Technical Implementation
 
 **Technologies Used** - HTML5 - CSS3 - Vanilla JavaScript - QRCode.js -
-Canvas API - LocalStorage - is.gd API
+Canvas API - LocalStorage.
 
 **Key Highlights** - Single-file application - Fully client-side
 processing - Privacy-focused - Responsive design - Offline support
@@ -199,7 +192,6 @@ This project demonstrates practical integration of:
 -   Frontend engineering
 -   Security-focused design
 -   Real-time data processing
--   Advanced browser APIs
 
 Ideal for: - AI / ML Internships - Data Analytics Roles - Software
 Engineering Positions
